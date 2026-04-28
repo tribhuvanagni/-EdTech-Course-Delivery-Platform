@@ -15,12 +15,15 @@ export default function Home() {
             <p className="mt-6 text-lg leading-8 text-gray-600">
               Join thousands of students learning from world-class instructors. Upskill your career with interactive video lessons, quizzes, and live progress tracking.
             </p>
-            <div className="mt-10 flex items-center justify-center gap-x-6">
+            <div className="mt-10 flex items-center justify-center gap-x-6 relative z-10">
               <Link href="/courses" className="rounded-md bg-blue-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
                 Browse Courses
               </Link>
               <Link href="/register" className="text-sm font-semibold leading-6 text-gray-900">
                 Join Now <span aria-hidden="true">→</span>
+              </Link>
+              <Link href="/login" className="text-sm font-semibold leading-6 text-gray-500 hover:text-gray-900">
+                Sign In
               </Link>
             </div>
           </div>
